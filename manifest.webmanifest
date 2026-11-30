@@ -1,0 +1,17 @@
+{
+  "name": "KKG Schulplaner",
+  "short_name": "KKG Planer",
+  "description": "Stundenplan, Hausaufgaben, Klausuren und Noten – für das Kaiser-Karls-Gymnasium Aachen.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFF4E0",
+  "theme_color": "#FFD23F",
+  "lang": "de",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
