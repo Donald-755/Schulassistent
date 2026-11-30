@@ -448,3 +448,39 @@ input[type="range"] { width: 100%; accent-color: var(--ink); }
 .note-box ol { margin: 6px 0 0; padding-left: 20px; }
 .note-box li { margin-bottom: 4px; }
 code { font-family: var(--mono); background: #fff; border: 2px solid var(--ink); border-radius: 5px; padding: 0 4px; font-size: 12px; }
+
+/* ---------- Räume & Import (v1.2) ---------- */
+.room-tag {
+  display: inline-flex; align-items: center; gap: 5px; font-family: var(--mono); font-weight: 900;
+  background: var(--ink); color: var(--paper); border-radius: 8px; padding: 3px 9px; font-size: 14px; white-space: nowrap;
+}
+.room-tag svg { width: 15px; height: 15px; }
+.room-tag.big { font-size: 22px; padding: 6px 12px; box-shadow: 3px 3px 0 rgba(255,255,255,.6); }
+.room-tag.big svg { width: 20px; height: 20px; }
+.hero-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 6px; }
+.slot .slot-room {
+  align-self: center; margin-right: 10px; flex-shrink: 0;
+  font-family: var(--mono); font-weight: 900; font-size: 15px; background: var(--ink); color: var(--paper);
+  border-radius: 8px; padding: 6px 8px; max-width: 120px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.opt-grid { display: flex; flex-direction: column; gap: 8px; }
+.opt {
+  display: flex; align-items: center; gap: 10px; text-align: left; cursor: pointer; width: 100%;
+  border: var(--b); border-radius: 10px; background: var(--paper); padding: 8px 10px; box-shadow: 2px 2px 0 var(--ink);
+}
+.opt .sw { width: 12px; align-self: stretch; border: 2px solid var(--ink); border-radius: 4px; flex-shrink: 0; }
+.opt .ot { display: flex; flex-direction: column; min-width: 0; }
+.opt .ot small { font-family: var(--mono); font-size: 12px; font-weight: 700; color: var(--muted); }
+.opt.active { background: var(--ink); color: var(--paper); box-shadow: none; transform: translate(2px, 2px); }
+.opt.active .ot small { color: #ddd; }
+.card.imp-on { background: #FFFBEA; }
+.import-bar {
+  position: sticky; bottom: calc(var(--nav-h) + var(--safe-b) + 10px); z-index: 30;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  background: var(--yellow); border: var(--b); border-radius: var(--r); box-shadow: var(--sh-lg); padding: 12px 14px; margin-top: 10px;
+}
+@media (min-width: 900px) { .import-bar { bottom: 20px; } }
+.room-chip { font-family: var(--mono); font-size: 13px; padding: 4px 10px; cursor: pointer; background: #DFFFE9; }
+.room-chip.sel { background: var(--ink); color: var(--paper); }
+#room-detail .tt-week .c { min-height: 44px; gap: 1px; }
+#room-detail .tt-week .c small { display: block; font-size: 10px; }

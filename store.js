@@ -11,7 +11,9 @@ const DEFAULT_SETTINGS = {
   gradeSystem: 'noten', // 'noten' (1–6) | 'punkte' (0–15)
   periods: 8,
   abWeeks: false,
-  abRef: null, // ISO-Datum eines Montags in einer A-Woche
+  abRef: null, // ISO-Datum eines Montags in einer A-Woche (nur bei abMode 'ref')
+  abMode: 'kw', // 'kw' = A in ungeraden, B in geraden Kalenderwochen (wie am KKG) | 'ref'
+  importSel: null, // zuletzt importierter Plan + gewählte Kurse
 };
 
 function blank() {

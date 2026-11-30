@@ -1,6 +1,6 @@
 // Service Worker: macht die App offline nutzbar.
 // Bei einem neuen Release VERSION hochzählen.
-const VERSION = 'kkg-planer-v1.1.0';
+const VERSION = 'kkg-planer-v1.2.0';
 const ASSETS = [
   './',
   './index.html',
@@ -10,6 +10,7 @@ const ASSETS = [
   './store.js',
   './sync.js',
   './data.js',
+  './plans.js',
   './icon-192.png',
   './icon-512.png',
   './apple-touch-icon.png',

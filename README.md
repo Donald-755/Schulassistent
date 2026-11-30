@@ -6,7 +6,9 @@ Läuft komplett über **GitHub Pages**, wird auf iPhone und iPad wie eine echte 
 ## Funktionen
 
 - **Heute**: aktuelle/nächste Stunde mit Restzeit, Tagesübersicht, fällige Hausaufgaben, Klausur-Countdown, Notenschnitt
-- **Stundenplan**: Tages- und Wochenansicht mit dem KKG-Stundenraster (1.–11. Stunde, Pausen), Doppelstunden, Räume, optional A/B-Wochen
+- **Stundenplan-Import**: Klasse 5a–10d oder EF/Q1/Q2 wählen, Wahlfächer/Kurse antippen – Stunden, **Räume**, Kurse und Lehrkraft-Kürzel werden automatisch übernommen (inkl. 14-tägiger Stunden: A = ungerade, B = gerade KW)
+- **Stundenplan**: Tages- und Wochenansicht mit dem KKG-Stundenraster (1.–11. Stunde, Pausen), Raum bei jeder Stunde, Hinweis bei Raumwechsel
+- **Räume**: freie Räume zu jeder Stunde finden, Wochenbelegung jedes Raums nachschlagen
 - **Hausaufgaben**: mit Fälligkeit „Nächste Stunde“ (automatisch aus dem Stundenplan), gruppiert nach Überfällig/Heute/Morgen/…
 - **Klausuren & Tests**: Countdown, Thema, Export in die Kalender-App (.ics, mit Erinnerung am Vortag), Note direkt nachtragen
 - **Noten**: Noten 1–6 (mit +/–) oder Punkte 0–15, schriftlich vs. sonstige Mitarbeit, Gewichtung pro Fach, Gesamtschnitt
@@ -46,12 +48,13 @@ Bei gleichzeitigen Änderungen gewinnt pro Eintrag die neuere Änderung.
 
 ## Datenschutz
 
-- Lehrkräfte sind im Code **nur mit Kürzel und Fächern** hinterlegt, ohne Namen.
+- Lehrkräfte sind im Code **nur mit Kürzel und Fächern** hinterlegt, ohne Namen. Aus den Stundenplänen wurden die Namen der Klassenleitungen nicht übernommen.
 - Alles, was du einträgst, bleibt auf deinen Geräten und, falls aktiviert, in deinem eigenen privaten Gist. Es gibt keinen Server und kein Tracking.
 
 ## Anpassen
 
 - **Stundenraster, Fächer, Lehrer-Kürzel, Links**: `data.js`
+- **Stundenpläne** (Stand 16.07.2026): `plans.js`. Bei einem neuen Schulplan diese Datei ersetzen; danach in der App unter *Plan → Import* neu übernehmen (deine Kurswahl bleibt gespeichert).
 - **Farben & Design**: Variablen oben in `style.css`
 - Nach Änderungen in `sw.js` die `VERSION` erhöhen, damit installierte Apps das Update laden.
 - Zum Testen einer Uhrzeit: `…/?now=2026-12-01T10:05`
